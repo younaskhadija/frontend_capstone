@@ -37,4 +37,11 @@ npm start
 
 (Instructions will be updated as development progresses.)
 
-## Project Structure# frontend_capstone
+## Project Structure
+
+Below is the initial project structure and the purpose of each file:
+
+- `.gitignore` - Specifies intentionally untracked files that Git should ignore.
+- `CLAUDE.md` - Contains development commands, guidelines, and rules for working in this codebase.
+- `LICENSE` - The MIT license for this project.
+- `README.md` - This file, providing an overview and documentation for the project.
