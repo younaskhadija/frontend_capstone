@@ -28,3 +28,9 @@ These commands are standard for this React/npm setup (and can be run via the pac
 - Prefer clear, well-commented code
 - Ask before making large structural changes to the project
 - Follow the conventions listed above when suggesting commits or code changes
+
+## Development Rules & Conventions
+
+1. **Schema Validation & Error Handling:** All interactive forms MUST enforce explicit input validation schemas (e.g., regex pattern matching, string length, and numeric type coercion) with user-friendly error messages before handling submission payloads.
+2. **Accessibility (a11y) Standards:** Every form control must be linked to a dedicated `<label>` element using matching `htmlFor`/`id` attributes. Field-level error messages must be bound using `aria-describedby` and `role="alert"`.
+3. **Verification Loop & Testing Environment:** Every new UI feature must include unit tests covering happy path submissions, invalid edge cases, and boundary values. Tests must execute within a configured DOM environment (e.g., Vitest with `jsdom`) and pass clean before code is merged.
