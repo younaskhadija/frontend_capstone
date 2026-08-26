@@ -1,0 +1,30 @@
+{
+  "name": "frontend_capstone",
+  "version": "1.0.0",
+  "description": "Capstone project for the Frontend Engineering with AI internship track, focused on building a modern frontend application using AI-assisted development workflows.",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/younaskhadija/frontend_capstone.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/younaskhadija/frontend_capstone/issues"
+  },
+  "homepage": "https://github.com/younaskhadija/frontend_capstone#readme",
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.2",
+    "jsdom": "^29.1.1",
+    "vitest": "^4.1.11"
+  }
+}
