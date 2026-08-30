@@ -2,8 +2,10 @@
   "name": "frontend_capstone",
   "version": "1.0.0",
   "description": "Capstone project for the Frontend Engineering with AI internship track, focused on building a modern frontend application using AI-assisted development workflows.",
-  "main": "index.js",
   "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
     "test": "vitest run"
   },
   "repository": {
@@ -13,18 +15,25 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/younaskhadija/frontend_capstone/issues"
   },
   "homepage": "https://github.com/younaskhadija/frontend_capstone#readme",
   "dependencies": {
+    "firebase": "^12.11.0",
     "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "react-dom": "^19.2.8",
+    "react-router-dom": "^7.18.3"
   },
   "devDependencies": {
     "@testing-library/react": "^16.3.2",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.5",
+    "@vitejs/plugin-react": "^6.1.1",
     "jsdom": "^29.1.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.2.2",
     "vitest": "^4.1.11"
   }
 }

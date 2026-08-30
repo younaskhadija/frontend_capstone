@@ -1,0 +1,35 @@
+.auth-view {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #eff6ff, #f8fafc 55%, #e0e7ff);
+  color: #172033;
+}
+
+.auth-view__card {
+  width: min(100%, 28rem);
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 1.25rem;
+  background: rgb(255 255 255 / 88%);
+  box-shadow: 0 24px 60px rgb(30 41 59 / 13%);
+}
+
+.auth-view__eyebrow { margin: 0 0 0.4rem; color: #2563eb; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; }
+.auth-view h1 { margin: 0; font-size: clamp(1.75rem, 5vw, 2.25rem); letter-spacing: -0.04em; }
+.auth-view__subtitle { margin: 0.75rem 0 1.75rem; color: #64748b; line-height: 1.5; }
+.auth-view__form { display: grid; gap: 1rem; }
+.auth-view__field { display: grid; gap: 0.45rem; color: #334155; font-size: 0.875rem; font-weight: 700; }
+.auth-view__field input { width: 100%; padding: 0.8rem 0.9rem; border: 1px solid #cbd5e1; border-radius: 0.7rem; outline: none; color: #172033; font: inherit; font-weight: 400; transition: border-color 160ms ease, box-shadow 160ms ease; }
+.auth-view__field input:focus { border-color: #2563eb; box-shadow: 0 0 0 4px rgb(37 99 235 / 15%); }
+.auth-view__field input[aria-invalid='true'] { border-color: #dc2626; }
+.auth-view__field span[role='alert'] { color: #b91c1c; font-size: 0.8rem; font-weight: 500; }
+.auth-view__submit { padding: 0.85rem 1rem; border: 0; border-radius: 0.7rem; background: #2563eb; color: #fff; cursor: pointer; font: inherit; font-weight: 800; transition: background-color 160ms ease, transform 160ms ease; }
+.auth-view__submit:hover:not(:disabled) { background: #1d4ed8; }
+.auth-view__submit:focus-visible, .auth-view__switch button:focus-visible { outline: 3px solid rgb(37 99 235 / 35%); outline-offset: 2px; }
+.auth-view__submit:active:not(:disabled) { transform: scale(0.98); }
+.auth-view__submit:disabled { cursor: wait; opacity: 0.7; }
+.auth-view__error { margin: 0; padding: 0.75rem; border-radius: 0.65rem; background: #fef2f2; color: #b91c1c; font-size: 0.875rem; }
+.auth-view__switch { margin: 1.5rem 0 0; color: #64748b; text-align: center; }
+.auth-view__switch button { border: 0; background: transparent; color: #1d4ed8; cursor: pointer; font: inherit; font-weight: 800; }
